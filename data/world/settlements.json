@@ -1,0 +1,6226 @@
+[
+  {
+    "id": "verdant_realm_capital",
+    "name": "Verdant_Realm_Capital",
+    "type": "capital",
+    "x": 695,
+    "y": 1121,
+    "kingdomId": "verdant_realm",
+    "population": 68033,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "verdant_realm_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "verdant_realm_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "verdant_realm_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "verdant_realm_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "4_7",
+    "adjacencyIds": [
+      "verdant_realm_city_0",
+      "verdant_realm_city_1",
+      "verdant_realm_town_0",
+      "verdant_realm_town_1",
+      "verdant_realm_town_3",
+      "verdant_realm_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 7,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "verdant_realm_city_0",
+    "name": "VerdantHarbor",
+    "type": "city",
+    "x": 799,
+    "y": 1168,
+    "kingdomId": "verdant_realm",
+    "population": 18496,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "verdant_realm_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "verdant_realm_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "marsh",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "4_7",
+    "adjacencyIds": [
+      "verdant_realm_town_0",
+      "verdant_realm_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "verdant_realm_city_1",
+    "name": "VerdantForge",
+    "type": "city",
+    "x": 616,
+    "y": 1100,
+    "kingdomId": "verdant_realm",
+    "population": 27494,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "verdant_realm_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "verdant_realm_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "3_6",
+    "adjacencyIds": [
+      "verdant_realm_town_1",
+      "verdant_realm_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 5,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "verdant_realm_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 719,
+    "y": 1244,
+    "kingdomId": "verdant_realm",
+    "population": 13820,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "marsh",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "4_7",
+    "adjacencyIds": [
+      "verdant_realm_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "verdant_realm_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 564,
+    "y": 1118,
+    "kingdomId": "verdant_realm",
+    "population": 6972,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "3_6",
+    "adjacencyIds": [
+      "verdant_realm_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "verdant_realm_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 667,
+    "y": 955,
+    "kingdomId": "verdant_realm",
+    "population": 11106,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "4_5",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "verdant_realm_town_3",
+    "name": "Woodton",
+    "type": "town",
+    "x": 819,
+    "y": 1042,
+    "kingdomId": "verdant_realm",
+    "population": 13373,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "5_6",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "verdant_realm_fort_0",
+    "name": "Verdant Watch",
+    "type": "fort",
+    "x": 591,
+    "y": 1185,
+    "kingdomId": "verdant_realm",
+    "population": 2800,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "verdant_realm_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "verdant_realm_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "3_7",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "azure_coast_capital",
+    "name": "Azure_Coast_Capital",
+    "type": "capital",
+    "x": 1697,
+    "y": 2731,
+    "kingdomId": "azure_coast",
+    "population": 51853,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "azure_coast_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "azure_coast_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "azure_coast_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "azure_coast_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "10_17",
+    "adjacencyIds": [
+      "azure_coast_city_0",
+      "azure_coast_city_1",
+      "azure_coast_town_0",
+      "azure_coast_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 7,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "azure_coast_city_0",
+    "name": "AzureHarbor",
+    "type": "city",
+    "x": 1792,
+    "y": 2770,
+    "kingdomId": "azure_coast",
+    "population": 15542,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "azure_coast_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "azure_coast_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "11_17",
+    "adjacencyIds": [
+      "azure_coast_town_0",
+      "azure_coast_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "azure_coast_city_1",
+    "name": "AzureForge",
+    "type": "city",
+    "x": 1570,
+    "y": 2720,
+    "kingdomId": "azure_coast",
+    "population": 24754,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "azure_coast_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "azure_coast_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "9_17",
+    "adjacencyIds": [
+      "azure_coast_town_1",
+      "azure_coast_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "azure_coast_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 1742,
+    "y": 2868,
+    "kingdomId": "azure_coast",
+    "population": 5374,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "10_17",
+    "adjacencyIds": [
+      "azure_coast_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "azure_coast_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 1563,
+    "y": 2809,
+    "kingdomId": "azure_coast",
+    "population": 10967,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "9_17",
+    "adjacencyIds": [
+      "azure_coast_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "azure_coast_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 1637,
+    "y": 2577,
+    "kingdomId": "azure_coast",
+    "population": 7095,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "10_16",
+    "adjacencyIds": [
+      "azure_coast_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "azure_coast_town_3",
+    "name": "Woodton",
+    "type": "town",
+    "x": 1862,
+    "y": 2675,
+    "kingdomId": "azure_coast",
+    "population": 13587,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "11_16",
+    "adjacencyIds": [
+      "azure_coast_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "azure_coast_fort_0",
+    "name": "Azure Watch",
+    "type": "fort",
+    "x": 1613,
+    "y": 2846,
+    "kingdomId": "azure_coast",
+    "population": 2878,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "azure_coast_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "azure_coast_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "10_17",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "azure_coast_fort_1",
+    "name": "Azure Watch",
+    "type": "fort",
+    "x": 1781,
+    "y": 2579,
+    "kingdomId": "azure_coast",
+    "population": 4042,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "azure_coast_fort_1_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "azure_coast_fort_1_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "11_16",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sands_of_zahar_capital",
+    "name": "Sands_of_Zahar_Capital",
+    "type": "capital",
+    "x": 3832,
+    "y": 2409,
+    "kingdomId": "sands_of_zahar",
+    "population": 70792,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "sands_of_zahar_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "sands_of_zahar_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "sands_of_zahar_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "sands_of_zahar_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "23_15",
+    "adjacencyIds": [
+      "sands_of_zahar_city_0",
+      "sands_of_zahar_city_1",
+      "sands_of_zahar_city_2",
+      "sands_of_zahar_town_0",
+      "sands_of_zahar_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 6,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "sands_of_zahar_city_0",
+    "name": "SandsHarbor",
+    "type": "city",
+    "x": 3967,
+    "y": 2415,
+    "kingdomId": "sands_of_zahar",
+    "population": 23622,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "sands_of_zahar_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "sands_of_zahar_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "24_15",
+    "adjacencyIds": [
+      "sands_of_zahar_town_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "sands_of_zahar_city_1",
+    "name": "SandsForge",
+    "type": "city",
+    "x": 3772,
+    "y": 2448,
+    "kingdomId": "sands_of_zahar",
+    "population": 17218,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "sands_of_zahar_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "sands_of_zahar_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "23_15",
+    "adjacencyIds": [
+      "sands_of_zahar_city_2",
+      "sands_of_zahar_town_0",
+      "sands_of_zahar_town_1",
+      "sands_of_zahar_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "sands_of_zahar_city_2",
+    "name": "SandsGate",
+    "type": "city",
+    "x": 3788,
+    "y": 2332,
+    "kingdomId": "sands_of_zahar",
+    "population": 24634,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "sands_of_zahar_city_2_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "sands_of_zahar_city_2_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "23_14",
+    "adjacencyIds": [
+      "sands_of_zahar_town_1",
+      "sands_of_zahar_town_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "sands_of_zahar_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 3816,
+    "y": 2515,
+    "kingdomId": "sands_of_zahar",
+    "population": 12195,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "23_15",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sands_of_zahar_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 3734,
+    "y": 2327,
+    "kingdomId": "sands_of_zahar",
+    "population": 12065,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "23_14",
+    "adjacencyIds": [
+      "sands_of_zahar_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sands_of_zahar_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 3920,
+    "y": 2285,
+    "kingdomId": "sands_of_zahar",
+    "population": 13218,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "24_14",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sands_of_zahar_fort_0",
+    "name": "Sands Watch",
+    "type": "fort",
+    "x": 3669,
+    "y": 2433,
+    "kingdomId": "sands_of_zahar",
+    "population": 4748,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "sands_of_zahar_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "sands_of_zahar_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "22_15",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "ironpeak_hold_capital",
+    "name": "Ironpeak_Hold_Capital",
+    "type": "capital",
+    "x": 3610,
+    "y": 634,
+    "kingdomId": "ironpeak_hold",
+    "population": 63019,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "ironpeak_hold_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "ironpeak_hold_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "ironpeak_hold_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "ironpeak_hold_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "22_3",
+    "adjacencyIds": [
+      "ironpeak_hold_city_0",
+      "ironpeak_hold_city_1",
+      "ironpeak_hold_city_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 8,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "ironpeak_hold_city_0",
+    "name": "IronpeakHarbor",
+    "type": "city",
+    "x": 3716,
+    "y": 652,
+    "kingdomId": "ironpeak_hold",
+    "population": 21459,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "ironpeak_hold_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "ironpeak_hold_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "23_4",
+    "adjacencyIds": [
+      "ironpeak_hold_town_0",
+      "ironpeak_hold_town_3",
+      "ironpeak_hold_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "ironpeak_hold_city_1",
+    "name": "IronpeakForge",
+    "type": "city",
+    "x": 3545,
+    "y": 686,
+    "kingdomId": "ironpeak_hold",
+    "population": 23995,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "ironpeak_hold_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "ironpeak_hold_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "22_4",
+    "adjacencyIds": [
+      "ironpeak_hold_town_0",
+      "ironpeak_hold_town_1",
+      "ironpeak_hold_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "ironpeak_hold_city_2",
+    "name": "IronpeakGate",
+    "type": "city",
+    "x": 3598,
+    "y": 519,
+    "kingdomId": "ironpeak_hold",
+    "population": 34880,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "ironpeak_hold_city_2_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "ironpeak_hold_city_2_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "22_3",
+    "adjacencyIds": [
+      "ironpeak_hold_town_2",
+      "ironpeak_hold_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 8,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "ironpeak_hold_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 3645,
+    "y": 784,
+    "kingdomId": "ironpeak_hold",
+    "population": 7959,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "22_4",
+    "adjacencyIds": [
+      "ironpeak_hold_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "ironpeak_hold_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 3460,
+    "y": 713,
+    "kingdomId": "ironpeak_hold",
+    "population": 8133,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "21_4",
+    "adjacencyIds": [
+      "ironpeak_hold_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "ironpeak_hold_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 3621,
+    "y": 443,
+    "kingdomId": "ironpeak_hold",
+    "population": 5936,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "22_2",
+    "adjacencyIds": [
+      "ironpeak_hold_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "ironpeak_hold_town_3",
+    "name": "Woodton",
+    "type": "town",
+    "x": 3789,
+    "y": 599,
+    "kingdomId": "ironpeak_hold",
+    "population": 6299,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "23_3",
+    "adjacencyIds": [
+      "ironpeak_hold_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "ironpeak_hold_fort_0",
+    "name": "Ironpeak Watch",
+    "type": "fort",
+    "x": 3509,
+    "y": 779,
+    "kingdomId": "ironpeak_hold",
+    "population": 4099,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "ironpeak_hold_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "ironpeak_hold_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "21_4",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "ironpeak_hold_fort_1",
+    "name": "Ironpeak Watch",
+    "type": "fort",
+    "x": 3703,
+    "y": 512,
+    "kingdomId": "ironpeak_hold",
+    "population": 2490,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "ironpeak_hold_fort_1_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "ironpeak_hold_fort_1_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "23_3",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "thornwall_capital",
+    "name": "Thornwall_Capital",
+    "type": "capital",
+    "x": 373,
+    "y": 1754,
+    "kingdomId": "thornwall",
+    "population": 69639,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "thornwall_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "thornwall_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "thornwall_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "thornwall_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "2_10",
+    "adjacencyIds": [
+      "thornwall_city_0",
+      "thornwall_city_1",
+      "thornwall_town_0",
+      "thornwall_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 7,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "thornwall_city_0",
+    "name": "ThornwallHarbor",
+    "type": "city",
+    "x": 482,
+    "y": 1766,
+    "kingdomId": "thornwall",
+    "population": 32737,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "thornwall_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "thornwall_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "3_11",
+    "adjacencyIds": [
+      "thornwall_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 5,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "thornwall_city_1",
+    "name": "ThornwallForge",
+    "type": "city",
+    "x": 251,
+    "y": 1734,
+    "kingdomId": "thornwall",
+    "population": 22858,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "thornwall_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "thornwall_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "1_10",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "thornwall_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 356,
+    "y": 1890,
+    "kingdomId": "thornwall",
+    "population": 5095,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "2_11",
+    "adjacencyIds": [
+      "thornwall_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "thornwall_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 376,
+    "y": 1591,
+    "kingdomId": "thornwall",
+    "population": 13759,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "2_9",
+    "adjacencyIds": [
+      "thornwall_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "thornwall_fort_0",
+    "name": "Thornwall Watch",
+    "type": "fort",
+    "x": 272,
+    "y": 1890,
+    "kingdomId": "thornwall",
+    "population": 3467,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "thornwall_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "thornwall_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "1_11",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "thornwall_fort_1",
+    "name": "Thornwall Watch",
+    "type": "fort",
+    "x": 444,
+    "y": 1653,
+    "kingdomId": "thornwall",
+    "population": 4116,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "thornwall_fort_1_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "thornwall_fort_1_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "2_10",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sunreach_capital",
+    "name": "Sunreach_Capital",
+    "type": "capital",
+    "x": 2401,
+    "y": 2399,
+    "kingdomId": "sunreach",
+    "population": 71251,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "sunreach_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "sunreach_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "sunreach_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "sunreach_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "15_14",
+    "adjacencyIds": [
+      "sunreach_city_0",
+      "sunreach_city_1",
+      "sunreach_town_0",
+      "sunreach_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 8,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "sunreach_city_0",
+    "name": "SunreachHarbor",
+    "type": "city",
+    "x": 2487,
+    "y": 2411,
+    "kingdomId": "sunreach",
+    "population": 15582,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "sunreach_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "sunreach_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "15_15",
+    "adjacencyIds": [
+      "sunreach_town_0",
+      "sunreach_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "sunreach_city_1",
+    "name": "SunreachForge",
+    "type": "city",
+    "x": 2262,
+    "y": 2384,
+    "kingdomId": "sunreach",
+    "population": 26447,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "sunreach_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "sunreach_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "14_14",
+    "adjacencyIds": [
+      "sunreach_town_1",
+      "sunreach_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 7,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "sunreach_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 2451,
+    "y": 2505,
+    "kingdomId": "sunreach",
+    "population": 10609,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "15_15",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sunreach_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 2269,
+    "y": 2445,
+    "kingdomId": "sunreach",
+    "population": 9344,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "14_15",
+    "adjacencyIds": [
+      "sunreach_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sunreach_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 2362,
+    "y": 2235,
+    "kingdomId": "sunreach",
+    "population": 8985,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "14_13",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sunreach_town_3",
+    "name": "Woodton",
+    "type": "town",
+    "x": 2582,
+    "y": 2343,
+    "kingdomId": "sunreach",
+    "population": 8273,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "16_14",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "sunreach_fort_0",
+    "name": "Sunreach Watch",
+    "type": "fort",
+    "x": 2260,
+    "y": 2482,
+    "kingdomId": "sunreach",
+    "population": 3767,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "sunreach_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "sunreach_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "14_15",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "frostgate_capital",
+    "name": "Frostgate_Capital",
+    "type": "capital",
+    "x": 2409,
+    "y": 333,
+    "kingdomId": "frostgate",
+    "population": 57062,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "frostgate_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "frostgate_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "frostgate_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "frostgate_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "15_2",
+    "adjacencyIds": [
+      "frostgate_city_0",
+      "frostgate_city_1",
+      "frostgate_town_0",
+      "frostgate_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 7,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "frostgate_city_0",
+    "name": "FrostgateHarbor",
+    "type": "city",
+    "x": 2493,
+    "y": 345,
+    "kingdomId": "frostgate",
+    "population": 28385,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "frostgate_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "frostgate_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "15_2",
+    "adjacencyIds": [
+      "frostgate_town_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 5,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "frostgate_city_1",
+    "name": "FrostgateForge",
+    "type": "city",
+    "x": 2336,
+    "y": 324,
+    "kingdomId": "frostgate",
+    "population": 28899,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "frostgate_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "frostgate_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "14_2",
+    "adjacencyIds": [
+      "frostgate_town_1",
+      "frostgate_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 5,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "frostgate_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 2468,
+    "y": 450,
+    "kingdomId": "frostgate",
+    "population": 5424,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "15_2",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "frostgate_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 2396,
+    "y": 213,
+    "kingdomId": "frostgate",
+    "population": 9815,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "14_1",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "frostgate_fort_0",
+    "name": "Frostgate Watch",
+    "type": "fort",
+    "x": 2233,
+    "y": 413,
+    "kingdomId": "frostgate",
+    "population": 4435,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "frostgate_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "frostgate_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "tundra",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "13_2",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "crimson_marches_capital",
+    "name": "Crimson_Marches_Capital",
+    "type": "capital",
+    "x": 2408,
+    "y": 1598,
+    "kingdomId": "crimson_marches",
+    "population": 63180,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "crimson_marches_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "crimson_marches_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "crimson_marches_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "crimson_marches_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "15_9",
+    "adjacencyIds": [
+      "crimson_marches_city_0",
+      "crimson_marches_city_1",
+      "crimson_marches_town_0",
+      "crimson_marches_fort_0",
+      "silvermere_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 4,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "crimson_marches_city_0",
+    "name": "CrimsonHarbor",
+    "type": "city",
+    "x": 2501,
+    "y": 1641,
+    "kingdomId": "crimson_marches",
+    "population": 31807,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "crimson_marches_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "crimson_marches_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "15_10",
+    "adjacencyIds": [
+      "crimson_marches_town_0",
+      "crimson_marches_town_2",
+      "silvermere_city_2",
+      "silvermere_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 6,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "crimson_marches_city_1",
+    "name": "CrimsonForge",
+    "type": "city",
+    "x": 2322,
+    "y": 1556,
+    "kingdomId": "crimson_marches",
+    "population": 17931,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "crimson_marches_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "crimson_marches_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "marsh",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "14_9",
+    "adjacencyIds": [
+      "crimson_marches_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "crimson_marches_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 2399,
+    "y": 1718,
+    "kingdomId": "crimson_marches",
+    "population": 8896,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "14_10",
+    "adjacencyIds": [
+      "crimson_marches_fort_0",
+      "silvermere_town_1",
+      "silvermere_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "crimson_marches_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 2225,
+    "y": 1522,
+    "kingdomId": "crimson_marches",
+    "population": 9919,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "marsh",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "13_9",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "crimson_marches_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 2578,
+    "y": 1525,
+    "kingdomId": "crimson_marches",
+    "population": 12436,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "16_9",
+    "adjacencyIds": [
+      "silvermere_city_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "crimson_marches_fort_0",
+    "name": "Crimson Watch",
+    "type": "fort",
+    "x": 2345,
+    "y": 1715,
+    "kingdomId": "crimson_marches",
+    "population": 3519,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "crimson_marches_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "crimson_marches_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "14_10",
+    "adjacencyIds": [
+      "silvermere_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "shadowfen_capital",
+    "name": "Shadowfen_Capital",
+    "type": "capital",
+    "x": 968,
+    "y": 2393,
+    "kingdomId": "shadowfen",
+    "population": 70299,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "shadowfen_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "shadowfen_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "shadowfen_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "shadowfen_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "6_14",
+    "adjacencyIds": [
+      "shadowfen_city_0",
+      "shadowfen_city_1",
+      "shadowfen_city_2",
+      "shadowfen_town_2",
+      "shadowfen_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 8,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "shadowfen_city_0",
+    "name": "ShadowfenHarbor",
+    "type": "city",
+    "x": 1078,
+    "y": 2453,
+    "kingdomId": "shadowfen",
+    "population": 27632,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "shadowfen_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "shadowfen_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "6_15",
+    "adjacencyIds": [
+      "shadowfen_town_0",
+      "shadowfen_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 4,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "shadowfen_city_1",
+    "name": "ShadowfenForge",
+    "type": "city",
+    "x": 864,
+    "y": 2469,
+    "kingdomId": "shadowfen",
+    "population": 26987,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "shadowfen_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "shadowfen_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "5_15",
+    "adjacencyIds": [
+      "shadowfen_town_1",
+      "shadowfen_fort_0",
+      "thornwald_town_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 4,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "shadowfen_city_2",
+    "name": "ShadowfenGate",
+    "type": "city",
+    "x": 935,
+    "y": 2303,
+    "kingdomId": "shadowfen",
+    "population": 32567,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "shadowfen_city_2_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "shadowfen_city_2_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "5_14",
+    "adjacencyIds": [
+      "shadowfen_town_2",
+      "shadowfen_fort_1",
+      "thornwald_city_0",
+      "thornwald_town_0",
+      "thornwald_town_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 4,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "shadowfen_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 1024,
+    "y": 2579,
+    "kingdomId": "shadowfen",
+    "population": 11259,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "6_16",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "shadowfen_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 792,
+    "y": 2449,
+    "kingdomId": "shadowfen",
+    "population": 6515,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "4_15",
+    "adjacencyIds": [
+      "shadowfen_fort_0",
+      "thornwald_town_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "shadowfen_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 940,
+    "y": 2295,
+    "kingdomId": "shadowfen",
+    "population": 5855,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "5_14",
+    "adjacencyIds": [
+      "shadowfen_fort_1",
+      "thornwald_city_0",
+      "thornwald_town_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "shadowfen_town_3",
+    "name": "Woodton",
+    "type": "town",
+    "x": 1141,
+    "y": 2384,
+    "kingdomId": "shadowfen",
+    "population": 14559,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "7_14",
+    "adjacencyIds": [
+      "shadowfen_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "shadowfen_fort_0",
+    "name": "Shadowfen Watch",
+    "type": "fort",
+    "x": 830,
+    "y": 2504,
+    "kingdomId": "shadowfen",
+    "population": 2435,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "shadowfen_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "shadowfen_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "steppe",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "5_15",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 30
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "shadowfen_fort_1",
+    "name": "Shadowfen Watch",
+    "type": "fort",
+    "x": 1053,
+    "y": 2293,
+    "kingdomId": "shadowfen",
+    "population": 2143,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "shadowfen_fort_1_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "shadowfen_fort_1_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "6_14",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "goldcrest_capital",
+    "name": "Goldcrest_Capital",
+    "type": "capital",
+    "x": 4327,
+    "y": 1133,
+    "kingdomId": "goldcrest",
+    "population": 58729,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "goldcrest_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "goldcrest_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "goldcrest_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "goldcrest_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "27_7",
+    "adjacencyIds": [
+      "goldcrest_city_0",
+      "goldcrest_city_1",
+      "goldcrest_town_0",
+      "goldcrest_town_1",
+      "goldcrest_town_2",
+      "goldcrest_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 8,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "goldcrest_city_0",
+    "name": "GoldcrestHarbor",
+    "type": "city",
+    "x": 4440,
+    "y": 1166,
+    "kingdomId": "goldcrest",
+    "population": 30871,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "goldcrest_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "goldcrest_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "27_7",
+    "adjacencyIds": [
+      "goldcrest_town_0",
+      "goldcrest_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 5,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "goldcrest_city_1",
+    "name": "GoldcrestForge",
+    "type": "city",
+    "x": 4257,
+    "y": 1104,
+    "kingdomId": "goldcrest",
+    "population": 28327,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "goldcrest_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "goldcrest_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "26_6",
+    "adjacencyIds": [
+      "goldcrest_town_1",
+      "goldcrest_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 6,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "goldcrest_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 4358,
+    "y": 1277,
+    "kingdomId": "goldcrest",
+    "population": 9590,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "27_7",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "goldcrest_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 4199,
+    "y": 1095,
+    "kingdomId": "goldcrest",
+    "population": 8075,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "26_6",
+    "adjacencyIds": [
+      "goldcrest_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "goldcrest_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 4411,
+    "y": 1009,
+    "kingdomId": "goldcrest",
+    "population": 7673,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "27_6",
+    "adjacencyIds": [
+      "goldcrest_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "goldcrest_fort_0",
+    "name": "Goldcrest Watch",
+    "type": "fort",
+    "x": 4185,
+    "y": 1229,
+    "kingdomId": "goldcrest",
+    "population": 3311,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "goldcrest_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "goldcrest_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "26_7",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "goldcrest_fort_1",
+    "name": "Goldcrest Watch",
+    "type": "fort",
+    "x": 4391,
+    "y": 1032,
+    "kingdomId": "goldcrest",
+    "population": 2444,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "goldcrest_fort_1_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "goldcrest_fort_1_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "27_6",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "stormhold_capital",
+    "name": "Stormhold_Capital",
+    "type": "capital",
+    "x": 253,
+    "y": 800,
+    "kingdomId": "stormhold",
+    "population": 78297,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "stormhold_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "stormhold_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "stormhold_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "stormhold_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "1_5",
+    "adjacencyIds": [
+      "stormhold_city_0",
+      "stormhold_city_1",
+      "stormhold_fort_0",
+      "stormhold_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 4,
+      "offense": 6,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "stormhold_city_0",
+    "name": "StormholdHarbor",
+    "type": "city",
+    "x": 339,
+    "y": 840,
+    "kingdomId": "stormhold",
+    "population": 25049,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "stormhold_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "stormhold_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "2_5",
+    "adjacencyIds": [
+      "stormhold_town_0",
+      "stormhold_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 2,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "stormhold_city_1",
+    "name": "StormholdForge",
+    "type": "city",
+    "x": 128,
+    "y": 794,
+    "kingdomId": "stormhold",
+    "population": 16134,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "stormhold_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "stormhold_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "0_4",
+    "adjacencyIds": [
+      "stormhold_town_1",
+      "stormhold_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "stormhold_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 317,
+    "y": 958,
+    "kingdomId": "stormhold",
+    "population": 10640,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "1_5",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "stormhold_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 57,
+    "y": 795,
+    "kingdomId": "stormhold",
+    "population": 12501,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "0_4",
+    "adjacencyIds": [
+      "stormhold_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "stormhold_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 405,
+    "y": 704,
+    "kingdomId": "stormhold",
+    "population": 10488,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "2_4",
+    "adjacencyIds": [
+      "stormhold_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "stormhold_fort_0",
+    "name": "Stormhold Watch",
+    "type": "fort",
+    "x": 144,
+    "y": 878,
+    "kingdomId": "stormhold",
+    "population": 2234,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "stormhold_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "stormhold_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "0_5",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "stormhold_fort_1",
+    "name": "Stormhold Watch",
+    "type": "fort",
+    "x": 316,
+    "y": 692,
+    "kingdomId": "stormhold",
+    "population": 2788,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "stormhold_fort_1_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "stormhold_fort_1_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "1_4",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "emberlands_capital",
+    "name": "Emberlands_Capital",
+    "type": "capital",
+    "x": 4419,
+    "y": 2727,
+    "kingdomId": "emberlands",
+    "population": 70164,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "emberlands_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "emberlands_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "emberlands_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "emberlands_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "27_17",
+    "adjacencyIds": [
+      "emberlands_city_0",
+      "emberlands_city_1",
+      "emberlands_city_2",
+      "emberlands_town_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 6,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "emberlands_city_0",
+    "name": "EmberlandsHarbor",
+    "type": "city",
+    "x": 4551,
+    "y": 2766,
+    "kingdomId": "emberlands",
+    "population": 15442,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "emberlands_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "emberlands_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "28_17",
+    "adjacencyIds": [
+      "emberlands_town_3",
+      "emberlands_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "emberlands_city_1",
+    "name": "EmberlandsForge",
+    "type": "city",
+    "x": 4361,
+    "y": 2793,
+    "kingdomId": "emberlands",
+    "population": 20682,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "emberlands_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "emberlands_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "27_17",
+    "adjacencyIds": [
+      "emberlands_town_0",
+      "emberlands_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "emberlands_city_2",
+    "name": "EmberlandsGate",
+    "type": "city",
+    "x": 4408,
+    "y": 2625,
+    "kingdomId": "emberlands",
+    "population": 19099,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "emberlands_city_2_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "emberlands_city_2_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "27_16",
+    "adjacencyIds": [
+      "emberlands_town_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "emberlands_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 4395,
+    "y": 2852,
+    "kingdomId": "emberlands",
+    "population": 10183,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "27_17",
+    "adjacencyIds": [
+      "emberlands_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "emberlands_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 4226,
+    "y": 2705,
+    "kingdomId": "emberlands",
+    "population": 11849,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "26_16",
+    "adjacencyIds": [
+      "emberlands_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "emberlands_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 4398,
+    "y": 2548,
+    "kingdomId": "emberlands",
+    "population": 8119,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "27_15",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "emberlands_town_3",
+    "name": "Woodton",
+    "type": "town",
+    "x": 4591,
+    "y": 2697,
+    "kingdomId": "emberlands",
+    "population": 10497,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "28_16",
+    "adjacencyIds": [
+      "emberlands_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "emberlands_fort_0",
+    "name": "Emberlands Watch",
+    "type": "fort",
+    "x": 4282,
+    "y": 2818,
+    "kingdomId": "emberlands",
+    "population": 4900,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "emberlands_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "emberlands_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "26_17",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "emberlands_fort_1",
+    "name": "Emberlands Watch",
+    "type": "fort",
+    "x": 4598,
+    "y": 2699,
+    "kingdomId": "emberlands",
+    "population": 2926,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "emberlands_fort_1_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "emberlands_fort_1_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "desert",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "28_16",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "silvermere_capital",
+    "name": "Silvermere_Capital",
+    "type": "capital",
+    "x": 2635,
+    "y": 1741,
+    "kingdomId": "silvermere",
+    "population": 68946,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "silvermere_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "silvermere_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "silvermere_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "silvermere_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "16_10",
+    "adjacencyIds": [
+      "silvermere_city_0",
+      "silvermere_city_1",
+      "silvermere_city_2",
+      "silvermere_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 8,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "silvermere_city_0",
+    "name": "SilvermereHarbor",
+    "type": "city",
+    "x": 2718,
+    "y": 1779,
+    "kingdomId": "silvermere",
+    "population": 32558,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "silvermere_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "silvermere_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "16_11",
+    "adjacencyIds": [
+      "silvermere_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 7,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "silvermere_city_1",
+    "name": "SilvermereForge",
+    "type": "city",
+    "x": 2553,
+    "y": 1842,
+    "kingdomId": "silvermere",
+    "population": 23264,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "silvermere_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "silvermere_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "15_11",
+    "adjacencyIds": [
+      "silvermere_town_0",
+      "silvermere_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "silvermere_city_2",
+    "name": "SilvermereGate",
+    "type": "city",
+    "x": 2600,
+    "y": 1645,
+    "kingdomId": "silvermere",
+    "population": 31735,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "silvermere_city_2_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "silvermere_city_2_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "16_10",
+    "adjacencyIds": [
+      "silvermere_town_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 8,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "silvermere_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 2615,
+    "y": 1909,
+    "kingdomId": "silvermere",
+    "population": 6508,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "16_11",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 7,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "silvermere_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 2443,
+    "y": 1706,
+    "kingdomId": "silvermere",
+    "population": 9866,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "15_10",
+    "adjacencyIds": [
+      "silvermere_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "silvermere_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 2740,
+    "y": 1616,
+    "kingdomId": "silvermere",
+    "population": 12712,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "mountain",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "17_10",
+    "adjacencyIds": [
+      "silvermere_fort_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 40,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 35,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "silvermere_fort_0",
+    "name": "Silvermere Watch",
+    "type": "fort",
+    "x": 2513,
+    "y": 1797,
+    "kingdomId": "silvermere",
+    "population": 4540,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "silvermere_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "silvermere_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "snow_cap",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "15_11",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "silvermere_fort_1",
+    "name": "Silvermere Watch",
+    "type": "fort",
+    "x": 2794,
+    "y": 1702,
+    "kingdomId": "silvermere",
+    "population": 3413,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "silvermere_fort_1_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "silvermere_fort_1_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "17_10",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "thornwald_capital",
+    "name": "Thornwald_Capital",
+    "type": "capital",
+    "x": 734,
+    "y": 2237,
+    "kingdomId": "thornwald",
+    "population": 52175,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "thornwald_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "thornwald_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "thornwald_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "thornwald_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "4_13",
+    "adjacencyIds": [
+      "thornwald_city_0",
+      "thornwald_city_1",
+      "thornwald_town_0",
+      "thornwald_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 7,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "thornwald_city_0",
+    "name": "ThornwaldHarbor",
+    "type": "city",
+    "x": 837,
+    "y": 2287,
+    "kingdomId": "thornwald",
+    "population": 23422,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "thornwald_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "thornwald_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "5_14",
+    "adjacencyIds": [
+      "thornwald_town_0",
+      "thornwald_town_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "thornwald_city_1",
+    "name": "ThornwaldForge",
+    "type": "city",
+    "x": 628,
+    "y": 2213,
+    "kingdomId": "thornwald",
+    "population": 29345,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "thornwald_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "thornwald_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "3_13",
+    "adjacencyIds": [
+      "thornwald_town_1"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 5,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "thornwald_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 794,
+    "y": 2338,
+    "kingdomId": "thornwald",
+    "population": 5975,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "4_14",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "thornwald_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 597,
+    "y": 2230,
+    "kingdomId": "thornwald",
+    "population": 13281,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "forest",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "3_13",
+    "adjacencyIds": [
+      "thornwald_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 40,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "thornwald_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 888,
+    "y": 2168,
+    "kingdomId": "thornwald",
+    "population": 5847,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "marsh",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "5_13",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 5,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "thornwald_fort_0",
+    "name": "Thornwald Watch",
+    "type": "fort",
+    "x": 621,
+    "y": 2372,
+    "kingdomId": "thornwald",
+    "population": 2809,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "thornwald_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "thornwald_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "highland",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "3_14",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 20,
+      "stone": 25,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 6,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "duskreach_capital",
+    "name": "Duskreach_Capital",
+    "type": "capital",
+    "x": 1669,
+    "y": 1444,
+    "kingdomId": "duskreach",
+    "population": 75682,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "duskreach_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "duskreach_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "duskreach_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "duskreach_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "10_9",
+    "adjacencyIds": [
+      "duskreach_city_0",
+      "duskreach_city_1",
+      "duskreach_city_2",
+      "duskreach_town_0",
+      "duskreach_town_2",
+      "duskreach_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 4,
+      "offense": 6,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "duskreach_city_0",
+    "name": "DuskreachHarbor",
+    "type": "city",
+    "x": 1787,
+    "y": 1502,
+    "kingdomId": "duskreach",
+    "population": 21901,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "duskreach_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "duskreach_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "11_9",
+    "adjacencyIds": [
+      "duskreach_town_0",
+      "duskreach_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "duskreach_city_1",
+    "name": "DuskreachForge",
+    "type": "city",
+    "x": 1609,
+    "y": 1537,
+    "kingdomId": "duskreach",
+    "population": 19796,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "duskreach_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "duskreach_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "10_9",
+    "adjacencyIds": [
+      "duskreach_town_0",
+      "duskreach_town_1",
+      "duskreach_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "duskreach_city_2",
+    "name": "DuskreachGate",
+    "type": "city",
+    "x": 1646,
+    "y": 1365,
+    "kingdomId": "duskreach",
+    "population": 20202,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "duskreach_city_2_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "duskreach_city_2_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "10_8",
+    "adjacencyIds": [
+      "duskreach_town_2",
+      "duskreach_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 6,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "duskreach_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 1692,
+    "y": 1591,
+    "kingdomId": "duskreach",
+    "population": 10919,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "10_9",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "duskreach_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 1511,
+    "y": 1527,
+    "kingdomId": "duskreach",
+    "population": 11890,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "9_9",
+    "adjacencyIds": [
+      "duskreach_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "duskreach_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 1687,
+    "y": 1334,
+    "kingdomId": "duskreach",
+    "population": 5587,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "10_8",
+    "adjacencyIds": [
+      "duskreach_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "duskreach_town_3",
+    "name": "Woodton",
+    "type": "town",
+    "x": 1783,
+    "y": 1375,
+    "kingdomId": "duskreach",
+    "population": 7401,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "11_8",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "duskreach_fort_0",
+    "name": "Duskreach Watch",
+    "type": "fort",
+    "x": 1504,
+    "y": 1469,
+    "kingdomId": "duskreach",
+    "population": 4520,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "duskreach_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "duskreach_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "9_9",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "brightwater_capital",
+    "name": "Brightwater_Capital",
+    "type": "capital",
+    "x": 3343,
+    "y": 1463,
+    "kingdomId": "brightwater",
+    "population": 60248,
+    "level": 5,
+    "buildings": [
+      {
+        "id": "brightwater_capital_castle",
+        "type": "castle",
+        "level": 5
+      },
+      {
+        "id": "brightwater_capital_market",
+        "type": "market",
+        "level": 4
+      },
+      {
+        "id": "brightwater_capital_barracks",
+        "type": "barracks",
+        "level": 4
+      },
+      {
+        "id": "brightwater_capital_granary",
+        "type": "granary",
+        "level": 4
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": true,
+    "regionKey": "20_9",
+    "adjacencyIds": [
+      "brightwater_city_0",
+      "brightwater_city_1",
+      "brightwater_city_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 8,
+      "food": 3,
+      "defense": 4,
+      "offense": 5,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "brightwater_city_0",
+    "name": "BrightwaterHarbor",
+    "type": "city",
+    "x": 3461,
+    "y": 1465,
+    "kingdomId": "brightwater",
+    "population": 30972,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "brightwater_city_0_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "brightwater_city_0_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "21_9",
+    "adjacencyIds": [
+      "brightwater_town_3"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 2,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "brightwater_city_1",
+    "name": "BrightwaterForge",
+    "type": "city",
+    "x": 3293,
+    "y": 1521,
+    "kingdomId": "brightwater",
+    "population": 30709,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "brightwater_city_1_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "brightwater_city_1_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "20_9",
+    "adjacencyIds": [
+      "brightwater_city_2",
+      "brightwater_town_1",
+      "brightwater_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 7,
+      "food": 3,
+      "defense": 2,
+      "offense": 4,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "brightwater_city_2",
+    "name": "BrightwaterGate",
+    "type": "city",
+    "x": 3324,
+    "y": 1394,
+    "kingdomId": "brightwater",
+    "population": 16649,
+    "level": 3,
+    "buildings": [
+      {
+        "id": "brightwater_city_2_market",
+        "type": "market",
+        "level": 3
+      },
+      {
+        "id": "brightwater_city_2_barracks",
+        "type": "barracks",
+        "level": 2
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": true,
+    "regionKey": "20_8",
+    "adjacencyIds": [
+      "brightwater_town_2"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 5,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 4
+    }
+  },
+  {
+    "id": "brightwater_town_0",
+    "name": "Millton",
+    "type": "town",
+    "x": 3385,
+    "y": 1645,
+    "kingdomId": "brightwater",
+    "population": 12921,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "peak",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "21_10",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 8,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "brightwater_town_1",
+    "name": "Wellton",
+    "type": "town",
+    "x": 3151,
+    "y": 1497,
+    "kingdomId": "brightwater",
+    "population": 6754,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "19_9",
+    "adjacencyIds": [
+      "brightwater_fort_0"
+    ],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "brightwater_town_2",
+    "name": "Fieldton",
+    "type": "town",
+    "x": 3275,
+    "y": 1323,
+    "kingdomId": "brightwater",
+    "population": 11746,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "20_8",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 4,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "brightwater_town_3",
+    "name": "Woodton",
+    "type": "town",
+    "x": 3505,
+    "y": 1393,
+    "kingdomId": "brightwater",
+    "population": 7412,
+    "level": 2,
+    "buildings": [],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": false,
+    "hasMarket": false,
+    "regionKey": "21_8",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 2,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  },
+  {
+    "id": "brightwater_fort_0",
+    "name": "Brightwater Watch",
+    "type": "fort",
+    "x": 3194,
+    "y": 1541,
+    "kingdomId": "brightwater",
+    "population": 3666,
+    "level": 2,
+    "buildings": [
+      {
+        "id": "brightwater_fort_0_fortification",
+        "type": "fortification",
+        "level": 4
+      },
+      {
+        "id": "brightwater_fort_0_barracks",
+        "type": "barracks",
+        "level": 3
+      }
+    ],
+    "terrainType": "deep_ocean",
+    "hasHarbor": false,
+    "hasCastle": true,
+    "hasMarket": false,
+    "regionKey": "19_9",
+    "adjacencyIds": [],
+    "production": {
+      "grain": 10,
+      "timber": 5,
+      "stone": 10,
+      "fresh_water": 20,
+      "gold": 5,
+      "tools": 10,
+      "cloth": 10,
+      "fish": 5,
+      "iron_ore": 5,
+      "horses": 5
+    },
+    "startingPosition": true,
+    "startScore": {
+      "economy": 3,
+      "food": 3,
+      "defense": 4,
+      "offense": 3,
+      "diplomacy": 3
+    }
+  }
+]

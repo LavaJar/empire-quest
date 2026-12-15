@@ -292,6 +292,11 @@ export class SoundManager {
     if (this.muted || !this.audioContext) return;
     if (this.currentMusic === 'playing') return;
 
+    // Resume AudioContext if suspended (browsers suspend until user interaction)
+    if (this.audioContext.state === 'suspended') {
+      this.audioContext.resume().catch(() => {});
+    }
+
     this.playlistIndex = 0;
     this.playNextTrack();
   }
@@ -384,6 +389,11 @@ export class SoundManager {
     }
     this.musicTracks = [];
     this.currentMusic = 'stopped';
+  }
+
+  /** Whether music is actively playing (for guards against double-start) */
+  public isPlaying(): boolean {
+    return this.currentMusic === 'playing';
   }
 
   public getCurrentMusic(): MusicState {

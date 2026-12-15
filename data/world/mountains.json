@@ -1,0 +1,156 @@
+[
+  {
+    "id": "ironpeak_mountains",
+    "name": "Ironpeak Mountains",
+    "x1": 3000,
+    "y1": 0,
+    "x2": 4200,
+    "y2": 1000,
+    "averageElevation": 3500,
+    "peaks": [
+      {
+        "id": "ironpeak_high",
+        "name": "Ironpeak High",
+        "x": 3600,
+        "y": 400,
+        "elevation": 5200,
+        "snowCapped": true
+      },
+      {
+        "id": "ironpeak_east",
+        "name": "Ironpeak East",
+        "x": 3900,
+        "y": 300,
+        "elevation": 4800,
+        "snowCapped": true
+      }
+    ],
+    "passes": [
+      {
+        "id": "ironpeak_pass",
+        "name": "Ironpeak Pass",
+        "x": 3500,
+        "y": 600,
+        "elevation": 1800,
+        "width": 3,
+        "movementCost": 2.5,
+        "connects": {
+          "from": "North",
+          "to": "South"
+        },
+        "navigableSeasons": [
+          "spring",
+          "summer",
+          "autumn"
+        ]
+      }
+    ],
+    "resourceIds": [
+      "iron_mine_1",
+      "iron_mine_2",
+      "quarry_1"
+    ],
+    "boundingBox": {
+      "x1": 3000,
+      "y1": 0,
+      "x2": 4200,
+      "y2": 1000
+    }
+  },
+  {
+    "id": "goldcrest_highlands",
+    "name": "Goldcrest Highlands",
+    "x1": 4200,
+    "y1": 1000,
+    "x2": 4800,
+    "y2": 1600,
+    "averageElevation": 2500,
+    "peaks": [
+      {
+        "id": "goldcrest_summit",
+        "name": "Goldcrest Summit",
+        "x": 4500,
+        "y": 1200,
+        "elevation": 4200,
+        "snowCapped": true
+      }
+    ],
+    "passes": [
+      {
+        "id": "goldcrest_pass",
+        "name": "Goldcrest Pass",
+        "x": 4400,
+        "y": 1400,
+        "elevation": 1500,
+        "width": 4,
+        "movementCost": 2,
+        "connects": {
+          "from": "East",
+          "to": "West"
+        },
+        "navigableSeasons": [
+          "spring",
+          "summer",
+          "autumn"
+        ]
+      }
+    ],
+    "resourceIds": [
+      "gold_mine_1",
+      "gem_mine_1"
+    ],
+    "boundingBox": {
+      "x1": 4200,
+      "y1": 1000,
+      "x2": 4800,
+      "y2": 1600
+    }
+  },
+  {
+    "id": "frostgate_peaks",
+    "name": "Frostgate Peaks",
+    "x1": 2000,
+    "y1": 0,
+    "x2": 3000,
+    "y2": 400,
+    "averageElevation": 2800,
+    "peaks": [
+      {
+        "id": "frostgate_summit",
+        "name": "Frostgate Summit",
+        "x": 2500,
+        "y": 150,
+        "elevation": 4500,
+        "snowCapped": true
+      }
+    ],
+    "passes": [
+      {
+        "id": "frostgate_pass",
+        "name": "Frostgate Pass",
+        "x": 2600,
+        "y": 300,
+        "elevation": 1600,
+        "width": 2,
+        "movementCost": 3,
+        "connects": {
+          "from": "North",
+          "to": "South"
+        },
+        "navigableSeasons": [
+          "summer"
+        ]
+      }
+    ],
+    "resourceIds": [
+      "iron_mine_3",
+      "quarry_2"
+    ],
+    "boundingBox": {
+      "x1": 2000,
+      "y1": 0,
+      "x2": 3000,
+      "y2": 400
+    }
+  }
+]

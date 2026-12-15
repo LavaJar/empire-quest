@@ -1,0 +1,2413 @@
+{
+  "edges": [
+    {
+      "from": "verdant_realm_capital",
+      "to": "verdant_realm_city_1",
+      "distance": 82,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 15,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "verdant_realm"
+    },
+    {
+      "from": "verdant_realm_city_1",
+      "to": "verdant_realm_town_1",
+      "distance": 55,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 11,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "verdant_realm"
+    },
+    {
+      "from": "verdant_realm_town_1",
+      "to": "verdant_realm_fort_0",
+      "distance": 72,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 12,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "verdant_realm"
+    },
+    {
+      "from": "verdant_realm_capital",
+      "to": "verdant_realm_city_0",
+      "distance": 114,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 19,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "verdant_realm"
+    },
+    {
+      "from": "verdant_realm_city_0",
+      "to": "verdant_realm_town_0",
+      "distance": 110,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 19,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "verdant_realm"
+    },
+    {
+      "from": "verdant_realm_city_0",
+      "to": "verdant_realm_town_3",
+      "distance": 128,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 20,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "verdant_realm"
+    },
+    {
+      "from": "verdant_realm_city_1",
+      "to": "verdant_realm_town_2",
+      "distance": 154,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 24,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "verdant_realm"
+    },
+    {
+      "from": "azure_coast_capital",
+      "to": "azure_coast_city_0",
+      "distance": 103,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 21,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "azure_coast"
+    },
+    {
+      "from": "azure_coast_city_0",
+      "to": "azure_coast_town_0",
+      "distance": 110,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 19,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "azure_coast"
+    },
+    {
+      "from": "azure_coast_city_0",
+      "to": "azure_coast_town_3",
+      "distance": 118,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 24,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "azure_coast"
+    },
+    {
+      "from": "azure_coast_town_3",
+      "to": "azure_coast_fort_1",
+      "distance": 126,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 26,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "azure_coast"
+    },
+    {
+      "from": "azure_coast_capital",
+      "to": "azure_coast_city_1",
+      "distance": 127,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 24,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "azure_coast"
+    },
+    {
+      "from": "azure_coast_city_1",
+      "to": "azure_coast_town_1",
+      "distance": 89,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 14,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "azure_coast"
+    },
+    {
+      "from": "azure_coast_town_1",
+      "to": "azure_coast_fort_0",
+      "distance": 62,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 10,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "azure_coast"
+    },
+    {
+      "from": "azure_coast_fort_1",
+      "to": "azure_coast_town_2",
+      "distance": 144,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 24,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "azure_coast"
+    },
+    {
+      "from": "sands_of_zahar_capital",
+      "to": "sands_of_zahar_city_1",
+      "distance": 72,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 12,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sands_of_zahar"
+    },
+    {
+      "from": "sands_of_zahar_city_1",
+      "to": "sands_of_zahar_town_0",
+      "distance": 80,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 14,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sands_of_zahar"
+    },
+    {
+      "from": "sands_of_zahar_capital",
+      "to": "sands_of_zahar_city_2",
+      "distance": 89,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 20,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sands_of_zahar"
+    },
+    {
+      "from": "sands_of_zahar_city_2",
+      "to": "sands_of_zahar_town_1",
+      "distance": 54,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 9,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sands_of_zahar"
+    },
+    {
+      "from": "sands_of_zahar_city_1",
+      "to": "sands_of_zahar_fort_0",
+      "distance": 104,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 19,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sands_of_zahar"
+    },
+    {
+      "from": "sands_of_zahar_capital",
+      "to": "sands_of_zahar_city_0",
+      "distance": 135,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 27,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sands_of_zahar"
+    },
+    {
+      "from": "sands_of_zahar_city_0",
+      "to": "sands_of_zahar_town_2",
+      "distance": 138,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 22,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sands_of_zahar"
+    },
+    {
+      "from": "ironpeak_hold_capital",
+      "to": "ironpeak_hold_city_1",
+      "distance": 83,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 17,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "ironpeak_hold_city_1",
+      "to": "ironpeak_hold_town_1",
+      "distance": 89,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 20,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "ironpeak_hold_town_1",
+      "to": "ironpeak_hold_fort_0",
+      "distance": 82,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 15,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "ironpeak_hold_capital",
+      "to": "ironpeak_hold_city_0",
+      "distance": 108,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 22,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "ironpeak_hold_city_0",
+      "to": "ironpeak_hold_town_3",
+      "distance": 90,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 15,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "ironpeak_hold_capital",
+      "to": "ironpeak_hold_city_2",
+      "distance": 116,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 26,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "ironpeak_hold_city_2",
+      "to": "ironpeak_hold_town_2",
+      "distance": 79,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 14,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "ironpeak_hold_city_2",
+      "to": "ironpeak_hold_fort_1",
+      "distance": 105,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 20,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "ironpeak_hold_fort_0",
+      "to": "ironpeak_hold_town_0",
+      "distance": 136,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 28,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "ironpeak_hold"
+    },
+    {
+      "from": "thornwall_capital",
+      "to": "thornwall_city_0",
+      "distance": 110,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 17,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwall"
+    },
+    {
+      "from": "thornwall_city_0",
+      "to": "thornwall_fort_1",
+      "distance": 119,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 19,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwall"
+    },
+    {
+      "from": "thornwall_fort_1",
+      "to": "thornwall_town_1",
+      "distance": 92,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 15,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwall"
+    },
+    {
+      "from": "thornwall_capital",
+      "to": "thornwall_city_1",
+      "distance": 124,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 21,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwall"
+    },
+    {
+      "from": "thornwall_capital",
+      "to": "thornwall_town_0",
+      "distance": 137,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 23,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwall"
+    },
+    {
+      "from": "thornwall_town_0",
+      "to": "thornwall_fort_0",
+      "distance": 84,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 17,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwall"
+    },
+    {
+      "from": "sunreach_capital",
+      "to": "sunreach_city_0",
+      "distance": 87,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 14,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sunreach"
+    },
+    {
+      "from": "sunreach_city_0",
+      "to": "sunreach_town_0",
+      "distance": 101,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 21,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sunreach"
+    },
+    {
+      "from": "sunreach_city_0",
+      "to": "sunreach_town_3",
+      "distance": 117,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 22,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sunreach"
+    },
+    {
+      "from": "sunreach_capital",
+      "to": "sunreach_town_1",
+      "distance": 140,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 22,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sunreach"
+    },
+    {
+      "from": "sunreach_town_1",
+      "to": "sunreach_fort_0",
+      "distance": 38,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 7,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sunreach"
+    },
+    {
+      "from": "sunreach_town_1",
+      "to": "sunreach_city_1",
+      "distance": 61,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 11,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sunreach"
+    },
+    {
+      "from": "sunreach_capital",
+      "to": "sunreach_town_2",
+      "distance": 169,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 29,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "sunreach"
+    },
+    {
+      "from": "frostgate_capital",
+      "to": "frostgate_city_1",
+      "distance": 74,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 17,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "frostgate"
+    },
+    {
+      "from": "frostgate_capital",
+      "to": "frostgate_city_0",
+      "distance": 85,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 19,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "frostgate"
+    },
+    {
+      "from": "frostgate_city_0",
+      "to": "frostgate_town_0",
+      "distance": 108,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 22,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "frostgate"
+    },
+    {
+      "from": "frostgate_capital",
+      "to": "frostgate_town_1",
+      "distance": 121,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 21,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "frostgate"
+    },
+    {
+      "from": "frostgate_city_1",
+      "to": "frostgate_fort_0",
+      "distance": 136,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 31,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "frostgate"
+    },
+    {
+      "from": "crimson_marches_capital",
+      "to": "crimson_marches_city_1",
+      "distance": 96,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 22,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "crimson_marches"
+    },
+    {
+      "from": "crimson_marches_capital",
+      "to": "crimson_marches_city_0",
+      "distance": 102,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 16,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "crimson_marches"
+    },
+    {
+      "from": "crimson_marches_city_1",
+      "to": "crimson_marches_town_1",
+      "distance": 103,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 16,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "crimson_marches"
+    },
+    {
+      "from": "crimson_marches_capital",
+      "to": "crimson_marches_town_0",
+      "distance": 120,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 20,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "crimson_marches"
+    },
+    {
+      "from": "crimson_marches_town_0",
+      "to": "crimson_marches_fort_0",
+      "distance": 54,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 10,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "crimson_marches"
+    },
+    {
+      "from": "crimson_marches_city_0",
+      "to": "crimson_marches_town_2",
+      "distance": 139,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 28,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "crimson_marches"
+    },
+    {
+      "from": "shadowfen_capital",
+      "to": "shadowfen_city_2",
+      "distance": 96,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 20,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "shadowfen_city_2",
+      "to": "shadowfen_town_2",
+      "distance": 9,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 2,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "shadowfen_town_2",
+      "to": "shadowfen_fort_1",
+      "distance": 113,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 18,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "shadowfen_capital",
+      "to": "shadowfen_city_0",
+      "distance": 125,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 21,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "shadowfen_city_0",
+      "to": "shadowfen_town_3",
+      "distance": 93,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 15,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "shadowfen_capital",
+      "to": "shadowfen_city_1",
+      "distance": 129,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 24,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "shadowfen_city_1",
+      "to": "shadowfen_fort_0",
+      "distance": 49,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 9,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "shadowfen_fort_0",
+      "to": "shadowfen_town_1",
+      "distance": 67,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 11,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "shadowfen_city_0",
+      "to": "shadowfen_town_0",
+      "distance": 137,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 25,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "shadowfen"
+    },
+    {
+      "from": "goldcrest_capital",
+      "to": "goldcrest_city_1",
+      "distance": 76,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 14,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "goldcrest"
+    },
+    {
+      "from": "goldcrest_city_1",
+      "to": "goldcrest_town_1",
+      "distance": 59,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 12,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "goldcrest"
+    },
+    {
+      "from": "goldcrest_capital",
+      "to": "goldcrest_city_0",
+      "distance": 118,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 20,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "goldcrest"
+    },
+    {
+      "from": "goldcrest_capital",
+      "to": "goldcrest_fort_1",
+      "distance": 120,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 27,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "goldcrest"
+    },
+    {
+      "from": "goldcrest_fort_1",
+      "to": "goldcrest_town_2",
+      "distance": 30,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 5,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "goldcrest"
+    },
+    {
+      "from": "goldcrest_town_1",
+      "to": "goldcrest_fort_0",
+      "distance": 135,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 23,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "goldcrest"
+    },
+    {
+      "from": "goldcrest_city_0",
+      "to": "goldcrest_town_0",
+      "distance": 138,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 31,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "goldcrest"
+    },
+    {
+      "from": "stormhold_capital",
+      "to": "stormhold_city_0",
+      "distance": 95,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 16,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "stormhold"
+    },
+    {
+      "from": "stormhold_city_0",
+      "to": "stormhold_town_0",
+      "distance": 120,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 19,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "stormhold"
+    },
+    {
+      "from": "stormhold_capital",
+      "to": "stormhold_fort_1",
+      "distance": 125,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 20,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "stormhold"
+    },
+    {
+      "from": "stormhold_fort_1",
+      "to": "stormhold_town_2",
+      "distance": 90,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 14,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "stormhold"
+    },
+    {
+      "from": "stormhold_capital",
+      "to": "stormhold_city_1",
+      "distance": 125,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 20,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "stormhold"
+    },
+    {
+      "from": "stormhold_city_1",
+      "to": "stormhold_town_1",
+      "distance": 71,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 15,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "stormhold"
+    },
+    {
+      "from": "stormhold_city_1",
+      "to": "stormhold_fort_0",
+      "distance": 86,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 15,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "stormhold"
+    },
+    {
+      "from": "emberlands_capital",
+      "to": "emberlands_city_1",
+      "distance": 88,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 20,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "emberlands_city_1",
+      "to": "emberlands_town_0",
+      "distance": 68,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 13,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "emberlands_city_1",
+      "to": "emberlands_fort_0",
+      "distance": 83,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 13,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "emberlands_capital",
+      "to": "emberlands_city_2",
+      "distance": 103,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 23,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "emberlands_city_2",
+      "to": "emberlands_town_2",
+      "distance": 78,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 18,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "emberlands_fort_0",
+      "to": "emberlands_town_1",
+      "distance": 126,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 26,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "emberlands_capital",
+      "to": "emberlands_city_0",
+      "distance": 138,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 23,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "emberlands_city_0",
+      "to": "emberlands_town_3",
+      "distance": 80,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 14,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "emberlands_town_3",
+      "to": "emberlands_fort_1",
+      "distance": 7,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 2,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "emberlands"
+    },
+    {
+      "from": "silvermere_capital",
+      "to": "silvermere_city_0",
+      "distance": 91,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 14,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "silvermere"
+    },
+    {
+      "from": "silvermere_capital",
+      "to": "silvermere_city_2",
+      "distance": 102,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 23,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "silvermere"
+    },
+    {
+      "from": "silvermere_city_0",
+      "to": "silvermere_fort_1",
+      "distance": 108,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 22,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "silvermere"
+    },
+    {
+      "from": "silvermere_fort_1",
+      "to": "silvermere_town_2",
+      "distance": 102,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 21,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "silvermere"
+    },
+    {
+      "from": "silvermere_capital",
+      "to": "silvermere_city_1",
+      "distance": 130,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 24,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "silvermere"
+    },
+    {
+      "from": "silvermere_city_1",
+      "to": "silvermere_fort_0",
+      "distance": 60,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 10,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "silvermere"
+    },
+    {
+      "from": "silvermere_city_1",
+      "to": "silvermere_town_0",
+      "distance": 91,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 21,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "silvermere"
+    },
+    {
+      "from": "silvermere_fort_0",
+      "to": "silvermere_town_1",
+      "distance": 115,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 18,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "silvermere"
+    },
+    {
+      "from": "thornwald_capital",
+      "to": "thornwald_city_1",
+      "distance": 109,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 19,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwald"
+    },
+    {
+      "from": "thornwald_city_1",
+      "to": "thornwald_town_1",
+      "distance": 35,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 6,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwald"
+    },
+    {
+      "from": "thornwald_capital",
+      "to": "thornwald_city_0",
+      "distance": 114,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 26,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwald"
+    },
+    {
+      "from": "thornwald_city_0",
+      "to": "thornwald_town_0",
+      "distance": 67,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 12,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwald"
+    },
+    {
+      "from": "thornwald_city_0",
+      "to": "thornwald_town_2",
+      "distance": 129,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 22,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwald"
+    },
+    {
+      "from": "thornwald_town_1",
+      "to": "thornwald_fort_0",
+      "distance": 144,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 24,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "thornwald"
+    },
+    {
+      "from": "duskreach_capital",
+      "to": "duskreach_city_2",
+      "distance": 82,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 19,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "duskreach"
+    },
+    {
+      "from": "duskreach_city_2",
+      "to": "duskreach_town_2",
+      "distance": 51,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 10,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "duskreach"
+    },
+    {
+      "from": "duskreach_town_2",
+      "to": "duskreach_town_3",
+      "distance": 104,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 19,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "duskreach"
+    },
+    {
+      "from": "duskreach_capital",
+      "to": "duskreach_city_1",
+      "distance": 111,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 21,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "duskreach"
+    },
+    {
+      "from": "duskreach_city_1",
+      "to": "duskreach_town_1",
+      "distance": 99,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 17,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "duskreach"
+    },
+    {
+      "from": "duskreach_town_1",
+      "to": "duskreach_fort_0",
+      "distance": 58,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 11,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "duskreach"
+    },
+    {
+      "from": "duskreach_city_1",
+      "to": "duskreach_town_0",
+      "distance": 99,
+      "transportMode": "road",
+      "baseCost": 0.030000000000000006,
+      "baseTime": 22,
+      "quality": 5,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "duskreach"
+    },
+    {
+      "from": "duskreach_town_3",
+      "to": "duskreach_city_0",
+      "distance": 127,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 22,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "duskreach"
+    },
+    {
+      "from": "brightwater_capital",
+      "to": "brightwater_city_2",
+      "distance": 72,
+      "transportMode": "road",
+      "baseCost": 0.015000000000000003,
+      "baseTime": 12,
+      "quality": 8,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "brightwater"
+    },
+    {
+      "from": "brightwater_capital",
+      "to": "brightwater_city_1",
+      "distance": 77,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 14,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "brightwater"
+    },
+    {
+      "from": "brightwater_city_2",
+      "to": "brightwater_town_2",
+      "distance": 86,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 16,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "brightwater"
+    },
+    {
+      "from": "brightwater_city_1",
+      "to": "brightwater_fort_0",
+      "distance": 101,
+      "transportMode": "road",
+      "baseCost": 0.02,
+      "baseTime": 19,
+      "quality": 7,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "brightwater"
+    },
+    {
+      "from": "brightwater_fort_0",
+      "to": "brightwater_town_1",
+      "distance": 62,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 13,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "brightwater"
+    },
+    {
+      "from": "brightwater_capital",
+      "to": "brightwater_city_0",
+      "distance": 118,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 19,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "brightwater"
+    },
+    {
+      "from": "brightwater_city_0",
+      "to": "brightwater_town_3",
+      "distance": 84,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 17,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "brightwater"
+    },
+    {
+      "from": "brightwater_city_1",
+      "to": "brightwater_town_0",
+      "distance": 154,
+      "transportMode": "road",
+      "baseCost": 0.01,
+      "baseTime": 24,
+      "quality": 9,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      },
+      "ownedBy": "brightwater"
+    },
+    {
+      "from": "crimson_marches_city_0",
+      "to": "silvermere_town_1",
+      "distance": 87,
+      "transportMode": "road",
+      "baseCost": 0.025,
+      "baseTime": 18,
+      "quality": 6,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      }
+    },
+    {
+      "from": "shadowfen_city_2",
+      "to": "thornwald_city_0",
+      "distance": 99,
+      "transportMode": "road",
+      "baseCost": 0.04,
+      "baseTime": 29,
+      "quality": 3,
+      "seasonModifier": {
+        "spring": 1,
+        "summer": 1,
+        "autumn": 1,
+        "winter": 1.2
+      }
+    }
+  ],
+  "adjacency": {
+    "verdant_realm_capital": [
+      "verdant_realm_city_1",
+      "verdant_realm_city_0"
+    ],
+    "verdant_realm_city_0": [
+      "verdant_realm_capital",
+      "verdant_realm_town_0",
+      "verdant_realm_town_3"
+    ],
+    "verdant_realm_city_1": [
+      "verdant_realm_capital",
+      "verdant_realm_town_1",
+      "verdant_realm_town_2"
+    ],
+    "verdant_realm_town_0": [
+      "verdant_realm_city_0"
+    ],
+    "verdant_realm_town_1": [
+      "verdant_realm_city_1",
+      "verdant_realm_fort_0"
+    ],
+    "verdant_realm_town_2": [
+      "verdant_realm_city_1"
+    ],
+    "verdant_realm_town_3": [
+      "verdant_realm_city_0"
+    ],
+    "verdant_realm_fort_0": [
+      "verdant_realm_town_1"
+    ],
+    "azure_coast_capital": [
+      "azure_coast_city_0",
+      "azure_coast_city_1"
+    ],
+    "azure_coast_city_0": [
+      "azure_coast_capital",
+      "azure_coast_town_0",
+      "azure_coast_town_3"
+    ],
+    "azure_coast_city_1": [
+      "azure_coast_capital",
+      "azure_coast_town_1"
+    ],
+    "azure_coast_town_0": [
+      "azure_coast_city_0"
+    ],
+    "azure_coast_town_1": [
+      "azure_coast_city_1",
+      "azure_coast_fort_0"
+    ],
+    "azure_coast_town_2": [
+      "azure_coast_fort_1"
+    ],
+    "azure_coast_town_3": [
+      "azure_coast_city_0",
+      "azure_coast_fort_1"
+    ],
+    "azure_coast_fort_0": [
+      "azure_coast_town_1"
+    ],
+    "azure_coast_fort_1": [
+      "azure_coast_town_3",
+      "azure_coast_town_2"
+    ],
+    "sands_of_zahar_capital": [
+      "sands_of_zahar_city_1",
+      "sands_of_zahar_city_2",
+      "sands_of_zahar_city_0"
+    ],
+    "sands_of_zahar_city_0": [
+      "sands_of_zahar_capital",
+      "sands_of_zahar_town_2"
+    ],
+    "sands_of_zahar_city_1": [
+      "sands_of_zahar_capital",
+      "sands_of_zahar_town_0",
+      "sands_of_zahar_fort_0"
+    ],
+    "sands_of_zahar_city_2": [
+      "sands_of_zahar_capital",
+      "sands_of_zahar_town_1"
+    ],
+    "sands_of_zahar_town_0": [
+      "sands_of_zahar_city_1"
+    ],
+    "sands_of_zahar_town_1": [
+      "sands_of_zahar_city_2"
+    ],
+    "sands_of_zahar_town_2": [
+      "sands_of_zahar_city_0"
+    ],
+    "sands_of_zahar_fort_0": [
+      "sands_of_zahar_city_1"
+    ],
+    "ironpeak_hold_capital": [
+      "ironpeak_hold_city_1",
+      "ironpeak_hold_city_0",
+      "ironpeak_hold_city_2"
+    ],
+    "ironpeak_hold_city_0": [
+      "ironpeak_hold_capital",
+      "ironpeak_hold_town_3"
+    ],
+    "ironpeak_hold_city_1": [
+      "ironpeak_hold_capital",
+      "ironpeak_hold_town_1"
+    ],
+    "ironpeak_hold_city_2": [
+      "ironpeak_hold_capital",
+      "ironpeak_hold_town_2",
+      "ironpeak_hold_fort_1"
+    ],
+    "ironpeak_hold_town_0": [
+      "ironpeak_hold_fort_0"
+    ],
+    "ironpeak_hold_town_1": [
+      "ironpeak_hold_city_1",
+      "ironpeak_hold_fort_0"
+    ],
+    "ironpeak_hold_town_2": [
+      "ironpeak_hold_city_2"
+    ],
+    "ironpeak_hold_town_3": [
+      "ironpeak_hold_city_0"
+    ],
+    "ironpeak_hold_fort_0": [
+      "ironpeak_hold_town_1",
+      "ironpeak_hold_town_0"
+    ],
+    "ironpeak_hold_fort_1": [
+      "ironpeak_hold_city_2"
+    ],
+    "thornwall_capital": [
+      "thornwall_city_0",
+      "thornwall_city_1",
+      "thornwall_town_0"
+    ],
+    "thornwall_city_0": [
+      "thornwall_capital",
+      "thornwall_fort_1"
+    ],
+    "thornwall_city_1": [
+      "thornwall_capital"
+    ],
+    "thornwall_town_0": [
+      "thornwall_capital",
+      "thornwall_fort_0"
+    ],
+    "thornwall_town_1": [
+      "thornwall_fort_1"
+    ],
+    "thornwall_fort_0": [
+      "thornwall_town_0"
+    ],
+    "thornwall_fort_1": [
+      "thornwall_city_0",
+      "thornwall_town_1"
+    ],
+    "sunreach_capital": [
+      "sunreach_city_0",
+      "sunreach_town_1",
+      "sunreach_town_2"
+    ],
+    "sunreach_city_0": [
+      "sunreach_capital",
+      "sunreach_town_0",
+      "sunreach_town_3"
+    ],
+    "sunreach_city_1": [
+      "sunreach_town_1"
+    ],
+    "sunreach_town_0": [
+      "sunreach_city_0"
+    ],
+    "sunreach_town_1": [
+      "sunreach_capital",
+      "sunreach_fort_0",
+      "sunreach_city_1"
+    ],
+    "sunreach_town_2": [
+      "sunreach_capital"
+    ],
+    "sunreach_town_3": [
+      "sunreach_city_0"
+    ],
+    "sunreach_fort_0": [
+      "sunreach_town_1"
+    ],
+    "frostgate_capital": [
+      "frostgate_city_1",
+      "frostgate_city_0",
+      "frostgate_town_1"
+    ],
+    "frostgate_city_0": [
+      "frostgate_capital",
+      "frostgate_town_0"
+    ],
+    "frostgate_city_1": [
+      "frostgate_capital",
+      "frostgate_fort_0"
+    ],
+    "frostgate_town_0": [
+      "frostgate_city_0"
+    ],
+    "frostgate_town_1": [
+      "frostgate_capital"
+    ],
+    "frostgate_fort_0": [
+      "frostgate_city_1"
+    ],
+    "crimson_marches_capital": [
+      "crimson_marches_city_1",
+      "crimson_marches_city_0",
+      "crimson_marches_town_0"
+    ],
+    "crimson_marches_city_0": [
+      "crimson_marches_capital",
+      "crimson_marches_town_2",
+      "silvermere_town_1"
+    ],
+    "crimson_marches_city_1": [
+      "crimson_marches_capital",
+      "crimson_marches_town_1"
+    ],
+    "crimson_marches_town_0": [
+      "crimson_marches_capital",
+      "crimson_marches_fort_0"
+    ],
+    "crimson_marches_town_1": [
+      "crimson_marches_city_1"
+    ],
+    "crimson_marches_town_2": [
+      "crimson_marches_city_0"
+    ],
+    "crimson_marches_fort_0": [
+      "crimson_marches_town_0"
+    ],
+    "shadowfen_capital": [
+      "shadowfen_city_2",
+      "shadowfen_city_0",
+      "shadowfen_city_1"
+    ],
+    "shadowfen_city_0": [
+      "shadowfen_capital",
+      "shadowfen_town_3",
+      "shadowfen_town_0"
+    ],
+    "shadowfen_city_1": [
+      "shadowfen_capital",
+      "shadowfen_fort_0"
+    ],
+    "shadowfen_city_2": [
+      "shadowfen_capital",
+      "shadowfen_town_2",
+      "thornwald_city_0"
+    ],
+    "shadowfen_town_0": [
+      "shadowfen_city_0"
+    ],
+    "shadowfen_town_1": [
+      "shadowfen_fort_0"
+    ],
+    "shadowfen_town_2": [
+      "shadowfen_city_2",
+      "shadowfen_fort_1"
+    ],
+    "shadowfen_town_3": [
+      "shadowfen_city_0"
+    ],
+    "shadowfen_fort_0": [
+      "shadowfen_city_1",
+      "shadowfen_town_1"
+    ],
+    "shadowfen_fort_1": [
+      "shadowfen_town_2"
+    ],
+    "goldcrest_capital": [
+      "goldcrest_city_1",
+      "goldcrest_city_0",
+      "goldcrest_fort_1"
+    ],
+    "goldcrest_city_0": [
+      "goldcrest_capital",
+      "goldcrest_town_0"
+    ],
+    "goldcrest_city_1": [
+      "goldcrest_capital",
+      "goldcrest_town_1"
+    ],
+    "goldcrest_town_0": [
+      "goldcrest_city_0"
+    ],
+    "goldcrest_town_1": [
+      "goldcrest_city_1",
+      "goldcrest_fort_0"
+    ],
+    "goldcrest_town_2": [
+      "goldcrest_fort_1"
+    ],
+    "goldcrest_fort_0": [
+      "goldcrest_town_1"
+    ],
+    "goldcrest_fort_1": [
+      "goldcrest_capital",
+      "goldcrest_town_2"
+    ],
+    "stormhold_capital": [
+      "stormhold_city_0",
+      "stormhold_fort_1",
+      "stormhold_city_1"
+    ],
+    "stormhold_city_0": [
+      "stormhold_capital",
+      "stormhold_town_0"
+    ],
+    "stormhold_city_1": [
+      "stormhold_capital",
+      "stormhold_town_1",
+      "stormhold_fort_0"
+    ],
+    "stormhold_town_0": [
+      "stormhold_city_0"
+    ],
+    "stormhold_town_1": [
+      "stormhold_city_1"
+    ],
+    "stormhold_town_2": [
+      "stormhold_fort_1"
+    ],
+    "stormhold_fort_0": [
+      "stormhold_city_1"
+    ],
+    "stormhold_fort_1": [
+      "stormhold_capital",
+      "stormhold_town_2"
+    ],
+    "emberlands_capital": [
+      "emberlands_city_1",
+      "emberlands_city_2",
+      "emberlands_city_0"
+    ],
+    "emberlands_city_0": [
+      "emberlands_capital",
+      "emberlands_town_3"
+    ],
+    "emberlands_city_1": [
+      "emberlands_capital",
+      "emberlands_town_0",
+      "emberlands_fort_0"
+    ],
+    "emberlands_city_2": [
+      "emberlands_capital",
+      "emberlands_town_2"
+    ],
+    "emberlands_town_0": [
+      "emberlands_city_1"
+    ],
+    "emberlands_town_1": [
+      "emberlands_fort_0"
+    ],
+    "emberlands_town_2": [
+      "emberlands_city_2"
+    ],
+    "emberlands_town_3": [
+      "emberlands_city_0",
+      "emberlands_fort_1"
+    ],
+    "emberlands_fort_0": [
+      "emberlands_city_1",
+      "emberlands_town_1"
+    ],
+    "emberlands_fort_1": [
+      "emberlands_town_3"
+    ],
+    "silvermere_capital": [
+      "silvermere_city_0",
+      "silvermere_city_2",
+      "silvermere_city_1"
+    ],
+    "silvermere_city_0": [
+      "silvermere_capital",
+      "silvermere_fort_1"
+    ],
+    "silvermere_city_1": [
+      "silvermere_capital",
+      "silvermere_fort_0",
+      "silvermere_town_0"
+    ],
+    "silvermere_city_2": [
+      "silvermere_capital"
+    ],
+    "silvermere_town_0": [
+      "silvermere_city_1"
+    ],
+    "silvermere_town_1": [
+      "silvermere_fort_0",
+      "crimson_marches_city_0"
+    ],
+    "silvermere_town_2": [
+      "silvermere_fort_1"
+    ],
+    "silvermere_fort_0": [
+      "silvermere_city_1",
+      "silvermere_town_1"
+    ],
+    "silvermere_fort_1": [
+      "silvermere_city_0",
+      "silvermere_town_2"
+    ],
+    "thornwald_capital": [
+      "thornwald_city_1",
+      "thornwald_city_0"
+    ],
+    "thornwald_city_0": [
+      "thornwald_capital",
+      "thornwald_town_0",
+      "thornwald_town_2",
+      "shadowfen_city_2"
+    ],
+    "thornwald_city_1": [
+      "thornwald_capital",
+      "thornwald_town_1"
+    ],
+    "thornwald_town_0": [
+      "thornwald_city_0"
+    ],
+    "thornwald_town_1": [
+      "thornwald_city_1",
+      "thornwald_fort_0"
+    ],
+    "thornwald_town_2": [
+      "thornwald_city_0"
+    ],
+    "thornwald_fort_0": [
+      "thornwald_town_1"
+    ],
+    "duskreach_capital": [
+      "duskreach_city_2",
+      "duskreach_city_1"
+    ],
+    "duskreach_city_0": [
+      "duskreach_town_3"
+    ],
+    "duskreach_city_1": [
+      "duskreach_capital",
+      "duskreach_town_1",
+      "duskreach_town_0"
+    ],
+    "duskreach_city_2": [
+      "duskreach_capital",
+      "duskreach_town_2"
+    ],
+    "duskreach_town_0": [
+      "duskreach_city_1"
+    ],
+    "duskreach_town_1": [
+      "duskreach_city_1",
+      "duskreach_fort_0"
+    ],
+    "duskreach_town_2": [
+      "duskreach_city_2",
+      "duskreach_town_3"
+    ],
+    "duskreach_town_3": [
+      "duskreach_town_2",
+      "duskreach_city_0"
+    ],
+    "duskreach_fort_0": [
+      "duskreach_town_1"
+    ],
+    "brightwater_capital": [
+      "brightwater_city_2",
+      "brightwater_city_1",
+      "brightwater_city_0"
+    ],
+    "brightwater_city_0": [
+      "brightwater_capital",
+      "brightwater_town_3"
+    ],
+    "brightwater_city_1": [
+      "brightwater_capital",
+      "brightwater_fort_0",
+      "brightwater_town_0"
+    ],
+    "brightwater_city_2": [
+      "brightwater_capital",
+      "brightwater_town_2"
+    ],
+    "brightwater_town_0": [
+      "brightwater_city_1"
+    ],
+    "brightwater_town_1": [
+      "brightwater_fort_0"
+    ],
+    "brightwater_town_2": [
+      "brightwater_city_2"
+    ],
+    "brightwater_town_3": [
+      "brightwater_city_0"
+    ],
+    "brightwater_fort_0": [
+      "brightwater_city_1",
+      "brightwater_town_1"
+    ]
+  },
+  "shortestPathsCount": 1260
+}

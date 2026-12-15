@@ -1,0 +1,62 @@
+[
+  {
+    "id": "silvermere_lakes",
+    "name": "Silvermere Lakes",
+    "center": {
+      "x": 2600,
+      "y": 1800
+    },
+    "radius": 120,
+    "area": 45200,
+    "depth": 45,
+    "freshWater": true,
+    "navigable": true,
+    "resourceIds": [
+      "fish_silvermere",
+      "pearls_silvermere"
+    ],
+    "kingdomIds": [
+      "silvermere",
+      "crimson_marches",
+      "brightwater"
+    ]
+  },
+  {
+    "id": "lake_frost",
+    "name": "Lake Frost",
+    "center": {
+      "x": 2400,
+      "y": 300
+    },
+    "radius": 60,
+    "area": 11300,
+    "depth": 30,
+    "freshWater": true,
+    "navigable": true,
+    "resourceIds": [
+      "fish_frost"
+    ],
+    "kingdomIds": [
+      "frostgate"
+    ]
+  },
+  {
+    "id": "lake_ember",
+    "name": "Lake Ember",
+    "center": {
+      "x": 4200,
+      "y": 2600
+    },
+    "radius": 40,
+    "area": 5000,
+    "depth": 20,
+    "freshWater": false,
+    "navigable": false,
+    "resourceIds": [
+      "sulfur_ember"
+    ],
+    "kingdomIds": [
+      "emberlands"
+    ]
+  }
+]

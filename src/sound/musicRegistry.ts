@@ -3,13 +3,13 @@
 
 // Playlist of all available tracks (circular rotation)
 export const playlist = [
-  '/audio/music/track01.mp3',
-  '/audio/music/track02.mp3',
-  '/audio/music/track03.mp3',
-  '/audio/music/track04.mp3',
-  '/audio/music/track05.mp3',
-  '/audio/music/track06.mp3',
-  '/audio/music/track07.mp3',
+  'audio/music/track01.mp3',
+  'audio/music/track02.mp3',
+  'audio/music/track03.mp3',
+  'audio/music/track04.mp3',
+  'audio/music/track05.mp3',
+  'audio/music/track06.mp3',
+  'audio/music/track07.mp3',
 ];
 
 /** Get the next track path given current index */

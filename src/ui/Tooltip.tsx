@@ -1,0 +1,7 @@
+import { MapFeature, SimulationState } from '../types';
+import { resourceDefs } from '../../data/resources';
+export default function Tooltip({ feature, simulation, position }: {feature: MapFeature | null; simulation: SimulationState; position:{x:number;y:number}}) {
+ if (!feature) return null; const owner=feature.kingdomId ? simulation.kingdoms[feature.kingdomId]?.def.name : 'Unclaimed'; const props=feature.properties ?? {};
+ const production=Object.entries(props.production as Record<string,number> | undefined ?? {});
+ return <aside className="tooltip" style={{left:Math.min(position.x+16, innerWidth-280), top:Math.min(position.y+16, innerHeight-190)}}><h3 className="empire-heading text-xs text-empire-gold-light">{feature.icon} {feature.name}</h3><p className="capitalize text-amber-100">{feature.type.replace(/_/g,' ')} · {owner}</p>{feature.description&&<p className="mt-1 text-stone-300">{feature.description}</p>}{production.length>0&&<p className="mt-1 text-green-300">{production.map(([id,n])=>`${resourceDefs[id as keyof typeof resourceDefs]?.icon ?? ''} +${n}/day`).join(' · ')}</p>}{['bridge','castle','fort'].includes(feature.type)&&<p className="text-stone-300">Structural integrity: {props.integrity ?? '100'}%</p>}<p className="mt-1 text-xs text-stone-400">Terrain movement cost: {props.movementCost ?? '1.0'}× · Weather: {simulation.weather.type.replace(/_/g,' ')}</p></aside>
+}

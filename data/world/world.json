@@ -1,0 +1,38 @@
+{
+  "name": "Empire Quest World",
+  "version": "1.0.0",
+  "widthKm": 4800,
+  "heightKm": 3200,
+  "tileCount": {
+    "width": 480,
+    "height": 320
+  },
+  "regionCount": {
+    "cols": 30,
+    "rows": 20
+  },
+  "kingdoms": [
+    "verdant_realm",
+    "azure_coast",
+    "sands_of_zahar",
+    "ironpeak_hold",
+    "thornwall",
+    "sunreach",
+    "frostgate",
+    "crimson_marches",
+    "shadowfen",
+    "goldcrest",
+    "stormhold",
+    "emberlands",
+    "silvermere",
+    "thornwald",
+    "duskreach",
+    "brightwater"
+  ],
+  "settlements": 133,
+  "rivers": 6,
+  "mountainRanges": 3,
+  "lakes": 3,
+  "chokepoints": 9,
+  "startingPositions": 133
+}

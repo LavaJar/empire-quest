@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ironpeak_pass",
+    "name": "Ironpeak Pass",
+    "type": "mountain_pass",
+    "x": 3500,
+    "y": 600,
+    "width": 3,
+    "connects": {
+      "from": "North",
+      "to": "South"
+    },
+    "strategicValue": 7,
+    "defensible": true
+  },
+  {
+    "id": "goldcrest_pass",
+    "name": "Goldcrest Pass",
+    "type": "mountain_pass",
+    "x": 4400,
+    "y": 1400,
+    "width": 4,
+    "connects": {
+      "from": "East",
+      "to": "West"
+    },
+    "strategicValue": 7,
+    "defensible": true
+  },
+  {
+    "id": "frostgate_pass",
+    "name": "Frostgate Pass",
+    "type": "mountain_pass",
+    "x": 2600,
+    "y": 300,
+    "width": 2,
+    "connects": {
+      "from": "North",
+      "to": "South"
+    },
+    "strategicValue": 9,
+    "defensible": true
+  },
+  {
+    "id": "silver_river_ford",
+    "name": "Silver River Ford",
+    "type": "ford",
+    "x": 2896,
+    "y": 1139,
+    "width": 2,
+    "connects": {
+      "from": "North",
+      "to": "South"
+    },
+    "strategicValue": 7,
+    "defensible": true
+  },
+  {
+    "id": "azure_river_ford",
+    "name": "Azure River Ford",
+    "type": "ford",
+    "x": 2212,
+    "y": 1811,
+    "width": 2,
+    "connects": {
+      "from": "North",
+      "to": "South"
+    },
+    "strategicValue": 7,
+    "defensible": true
+  },
+  {
+    "id": "zahar_river_ford",
+    "name": "Zahar River Ford",
+    "type": "ford",
+    "x": 3903,
+    "y": 2332,
+    "width": 2,
+    "connects": {
+      "from": "North",
+      "to": "South"
+    },
+    "strategicValue": 6,
+    "defensible": true
+  },
+  {
+    "id": "frost_river_ford",
+    "name": "Frost River Ford",
+    "type": "ford",
+    "x": 2244,
+    "y": 326,
+    "width": 2,
+    "connects": {
+      "from": "North",
+      "to": "South"
+    },
+    "strategicValue": 7,
+    "defensible": true
+  },
+  {
+    "id": "thorn_river_ford",
+    "name": "Thorn River Ford",
+    "type": "ford",
+    "x": 608,
+    "y": 2229,
+    "width": 2,
+    "connects": {
+      "from": "North",
+      "to": "South"
+    },
+    "strategicValue": 7,
+    "defensible": true
+  },
+  {
+    "id": "crimson_river_ford",
+    "name": "Crimson River Ford",
+    "type": "ford",
+    "x": 2573,
+    "y": 2018,
+    "width": 2,
+    "connects": {
+      "from": "North",
+      "to": "South"
+    },
+    "strategicValue": 6,
+    "defensible": true
+  }
+]
