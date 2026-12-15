@@ -1,0 +1,3 @@
+# Generated dependencies and local Vite output
+/node_modules/
+/dist/
