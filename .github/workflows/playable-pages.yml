@@ -1,0 +1,49 @@
+name: Build and deploy playable Empire Quest
+
+on:
+  push:
+    branches: [main, fix/playable-pages-deployment]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: empire-quest-pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run test:run
+      - run: npm run build
+      - name: Confirm compiled game entry point
+        run: |
+          test -f dist/index.html
+          grep -q '/empire-quest/assets/' dist/index.html
+          test "$(find dist/assets -name '*.js' | wc -l)" -gt 0
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy compiled game
+        id: deployment
+        uses: actions/deploy-pages@v4
